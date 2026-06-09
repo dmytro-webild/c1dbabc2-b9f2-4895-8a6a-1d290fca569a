@@ -110,7 +110,6 @@ export default function HomePage() {
           ]}
           textboxLayout="default"
           useInvertedBackground={false}
-          carouselMode="auto"
         />
       </div>
 
