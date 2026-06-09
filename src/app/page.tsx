@@ -11,12 +11,12 @@ import { Star, Users, ChefHat, Bike, PartyPopper } from 'lucide-react';
 
 export default function HomePage() {
   const navItems = [
-    { name: "Home", href: "/" },
-    { name: "Menu", href: "/menu" },
-    { name: "Party & Events", href: "/events" },
-    { name: "Gallery", href: "/gallery" },
-    { name: "About Us", href: "/about" },
-    { name: "Contact", href: "/contact" }
+    { name: "Home", id: "/" },
+    { name: "Menu", id: "/menu" },
+    { name: "Party & Events", id: "/events" },
+    { name: "Gallery", id: "/gallery" },
+    { name: "About Us", id: "/about" },
+    { name: "Contact", id: "/contact" }
   ];
 
   const navbarProps = {
@@ -62,7 +62,6 @@ export default function HomePage() {
           imageSrc="http://img.b2bpic.net/free-photo/woman-pours-plain-youghurt-greens-kutab-pomegranate-side-view_141793-3237.jpg"
           imageAlt="arabic restaurant food spread family"
           showDimOverlay={true}
-          useInvertedBackground={true}
         />
       </div>
 
@@ -81,6 +80,7 @@ export default function HomePage() {
           gridVariant="bento-grid"
           animationType="slide-up"
           useInvertedBackground={false}
+          textboxLayout="default"
         />
       </div>
 
@@ -89,11 +89,11 @@ export default function HomePage() {
           title="Why Choose MRA?"
           description="More than just a meal, it's an experience built on quality, care, and community. Discover why MRA is Muscat's beloved destination."
           features={[
-            { title: "Nearly 2,000 Happy Reviews", description: "Our commitment to quality food and service shines through the incredible feedback from our cherished guests.", bentoComponent: "reveal-icon", icon: <Star /> },
-            { title: "Family-Friendly Atmosphere", description: "A welcoming space where families can create lasting memories over delicious meals and warm conversations.", bentoComponent: "reveal-icon", icon: <Users /> },
-            { title: "Freshly Prepared Food", description: "Every dish is crafted with the freshest ingredients, ensuring authentic flavors and a delightful culinary experience.", bentoComponent: "reveal-icon", icon: <ChefHat /> },
-            { title: "Fast Takeaway & Delivery", description: "Enjoy your MRA favorites at home with our efficient takeaway and convenient no-contact delivery services.", bentoComponent: "reveal-icon", icon: <Bike /> },
-            { title: "Dedicated Party Hall", description: "Host your special gatherings in our private upstairs party hall, perfect for any celebration.", bentoComponent: "reveal-icon", icon: <PartyPopper /> }
+            { title: "Nearly 2,000 Happy Reviews", description: "Our commitment to quality food and service shines through the incredible feedback from our cherished guests.", bentoComponent: "reveal-icon", icon: Star },
+            { title: "Family-Friendly Atmosphere", description: "A welcoming space where families can create lasting memories over delicious meals and warm conversations.", bentoComponent: "reveal-icon", icon: Users },
+            { title: "Freshly Prepared Food", description: "Every dish is crafted with the freshest ingredients, ensuring authentic flavors and a delightful culinary experience.", bentoComponent: "reveal-icon", icon: ChefHat },
+            { title: "Fast Takeaway & Delivery", description: "Enjoy your MRA favorites at home with our efficient takeaway and convenient no-contact delivery services.", bentoComponent: "reveal-icon", icon: Bike },
+            { title: "Dedicated Party Hall", description: "Host your special gatherings in our private upstairs party hall, perfect for any celebration.", bentoComponent: "reveal-icon", icon: PartyPopper }
           ]}
           textboxLayout="default"
           animationType="slide-up"
@@ -120,8 +120,6 @@ export default function HomePage() {
       <div id="about" data-section="about">
         <TextAbout
           title="Our Story: A Taste of Oman"
-          description="MRA Bakery & Restaurant has been a cherished culinary landmark in Muscat, bringing together the rich tapestry of authentic Omani and Indian flavours with warm hospitality. We are dedicated to creating memorable dining experiences for families, friends, and visitors alike, using only the freshest ingredients and time-honoured recipes. For nearly two decades, MRA has been more than just a restaurant; it’s a place where communities connect, traditions are celebrated, and every guest feels like family. Join us to discover a place where every dish tells a story, and every moment is savored."
-          useInvertedBackground={true}
         />
       </div>
 
