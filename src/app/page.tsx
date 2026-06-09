@@ -120,6 +120,7 @@ export default function HomePage() {
       <div id="about" data-section="about">
         <TextAbout
           title="Our Story: A Taste of Oman"
+          useInvertedBackground={true}
         />
       </div>
 
