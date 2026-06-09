@@ -11,12 +11,7 @@ import { Star, Users, ChefHat, Bike, PartyPopper } from 'lucide-react';
 
 export default function HomePage() {
   const navItems = [
-    { name: "Home", id: "/" },
-    { name: "Menu", id: "/menu" },
-    { name: "Party & Events", id: "/events" },
-    { name: "Gallery", id: "/gallery" },
-    { name: "About Us", id: "/about" },
-    { name: "Contact", id: "/contact" }
+    { name: "Home", id: "/" }
   ];
 
   const navbarProps = {
@@ -96,8 +91,9 @@ export default function HomePage() {
             { title: "Dedicated Party Hall", description: "Host your special gatherings in our private upstairs party hall, perfect for any celebration.", bentoComponent: "reveal-icon", icon: PartyPopper }
           ]}
           textboxLayout="default"
-          animationType="slide-up"
+          animationType="blur-reveal"
           useInvertedBackground={true}
+          carouselMode="auto"
         />
       </div>
 
@@ -114,6 +110,7 @@ export default function HomePage() {
           ]}
           textboxLayout="default"
           useInvertedBackground={false}
+          carouselMode="auto"
         />
       </div>
 
@@ -121,6 +118,7 @@ export default function HomePage() {
         <TextAbout
           title="Our Story: A Taste of Oman"
           useInvertedBackground={true}
+          tag="Our Story"
         />
       </div>
 
