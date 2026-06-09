@@ -29,16 +29,16 @@ export default function HomePage() {
 
   return (
     <ThemeProvider
-      defaultButtonVariant="elastic-effect"
-      defaultTextAnimation="entrance-slide"
-      borderRadius="pill"
-      contentWidth="small"
-      sizing="medium"
-      background="none"
-      cardStyle="inset"
+      defaultButtonVariant="shift-hover"
+      defaultTextAnimation="reveal-blur"
+      borderRadius="rounded"
+      contentWidth="medium"
+      sizing="mediumLarge"
+      background="aurora"
+      cardStyle="soft-shadow"
       primaryButtonStyle="diagonal-gradient"
-      secondaryButtonStyle="radial-glow"
-      headingFontWeight="medium"
+      secondaryButtonStyle="solid"
+      headingFontWeight="semibold"
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingInline {...navbarProps} />
@@ -49,12 +49,12 @@ export default function HomePage() {
           logoText="MRA Bakery & Restaurant"
           description="Where Great Food Brings Families Together. Experience authentic flavours, freshly baked delights, and warm Omani hospitality at MRA Bakery & Restaurant."
           buttons={[
-            { text: "View Menu", href: "/menu" },
+            { text: "View Menu", href: "#featured-specialities" },
             { text: "Order Online", href: "https://www.talabat.com/oman/mra-bakery-restaurant" },
             { text: "Call Now", href: "tel:+96898907907" },
             { text: "Get Directions", href: "https://www.google.com/maps/dir/?api=1&destination=MRA+Bakery+%26+Restaurant+Muscat+112+Oman" }
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/woman-pours-plain-youghurt-greens-kutab-pomegranate-side-view_141793-3237.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EtPEEIHJf8uPu0Jb2Soa6XTzNf/uploaded-1780995839833-zpwb1r4g.png"
           imageAlt="arabic restaurant food spread family"
           showDimOverlay={true}
         />
